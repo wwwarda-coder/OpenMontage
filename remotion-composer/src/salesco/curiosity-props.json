@@ -1,0 +1,256 @@
+{
+ "r1": {
+  "audio": "salesco/r1_audio.wav",
+  "dur": 20.91,
+  "segs": [
+   {
+    "start": 0.6,
+    "end": 3.773,
+    "sub": "Her ürünün arkasında, görünmeyen bir yolculuk var.",
+    "visual": {
+     "kind": "head",
+     "tag": "Hiç düşündünüz mü?",
+     "lines": [
+      "Her ürünün",
+      "arkasında",
+      "*görünmeyen*",
+      "bir *yolculuk*",
+      "var."
+     ]
+    }
+   },
+   {
+    "start": 4.173,
+    "end": 7.746,
+    "sub": "Analiz. Görüşme. Listeleme. Sevkiyat.",
+    "visual": {
+     "kind": "list",
+     "tag": "Rafa giden yol",
+     "items": [
+      "Analiz",
+      "Görüşme",
+      "Listeleme",
+      "Sevkiyat"
+     ]
+    }
+   },
+   {
+    "start": 8.147,
+    "end": 11.334,
+    "sub": "Çoğu marka, bu yolculuğu tek başına yürütmeye çalışır.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Çoğu marka",
+      "bu yolu",
+      "*tek başına*",
+      "yürümeye",
+      "çalışır."
+     ]
+    }
+   },
+   {
+    "start": 11.734,
+    "end": 15.524,
+    "sub": "SalesCo, bu yolculuğu markalar için baştan sona yönetir.",
+    "visual": {
+     "kind": "head",
+     "tag": "SalesCo",
+     "lines": [
+      "Biz bu",
+      "yolculuğu",
+      "*baştan sona*",
+      "yönetiyoruz."
+     ]
+    }
+   },
+   {
+    "start": 15.924,
+    "end": 19.408,
+    "sub": "Rafın arkasını merak ediyorsanız, bizi takip edin.",
+    "visual": {
+     "kind": "cta",
+     "lines": [
+      "Rafın arkasını",
+      "*merak*",
+      "ediyorsanız,",
+      "takipte kalın."
+     ]
+    }
+   }
+  ]
+ },
+ "r2": {
+  "audio": "salesco/r2_audio.wav",
+  "dur": 18.95,
+  "segs": [
+   {
+    "start": 0.6,
+    "end": 3.737,
+    "sub": "Bir ürün, ulusal bir market rafına nasıl girer?",
+    "visual": {
+     "kind": "head",
+     "tag": "Soru",
+     "lines": [
+      "Bir ürün",
+      "ulusal market",
+      "rafına",
+      "*nasıl* girer?"
+     ]
+    }
+   },
+   {
+    "start": 4.137,
+    "end": 6.077,
+    "sub": "Cevap, dört adımda saklı.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Cevap",
+      "*4 adımda*",
+      "saklı."
+     ],
+     "size": 120
+    }
+   },
+   {
+    "start": 6.477,
+    "end": 9.854,
+    "sub": "Analiz. Rota. Aksiyon. Raporlama.",
+    "visual": {
+     "kind": "steps",
+     "items": [
+      {
+       "n": "01",
+       "t": "Analiz",
+       "d": "Pazar, rakip, fiyat ve gramaj"
+      },
+      {
+       "n": "02",
+       "t": "Rota",
+       "d": "Doğru market, doğru strateji"
+      },
+      {
+       "n": "03",
+       "t": "Aksiyon",
+       "d": "Görüşme, anlaşma, listeleme"
+      },
+      {
+       "n": "04",
+       "t": "Raporlama",
+       "d": "Her adım ölçülebilir"
+      }
+     ]
+    }
+   },
+   {
+    "start": 10.254,
+    "end": 13.864,
+    "sub": "1.500'den fazla ürün, bu yolla raflarda yerini aldı.",
+    "visual": {
+     "kind": "stat",
+     "tag": "Bu yolla",
+     "value": 1500,
+     "suffix": "+",
+     "label": "ürün rafta\nyerini aldı."
+    }
+   },
+   {
+    "start": 14.264,
+    "end": 17.454,
+    "sub": "Adımların perde arkası için, bizi takip edin.",
+    "visual": {
+     "kind": "cta",
+     "lines": [
+      "Adımların",
+      "*perde arkası*",
+      "için",
+      "takipte kalın."
+     ]
+    }
+   }
+  ]
+ },
+ "r3": {
+  "audio": "salesco/r3_audio.wav",
+  "dur": 19.86,
+  "segs": [
+   {
+    "start": 0.6,
+    "end": 4.917,
+    "sub": "Ulusal marketlerde satmak için, satış ekibi kurmanız gerekmez.",
+    "visual": {
+     "kind": "head",
+     "tag": "Biliyor muydunuz?",
+     "lines": [
+      "Ulusal markette",
+      "satmak için",
+      "*satış ekibi*",
+      "kurmanız",
+      "gerekmez."
+     ],
+     "size": 92
+    }
+   },
+   {
+    "start": 5.317,
+    "end": 6.503,
+    "sub": "Peki ne gerekir?",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Peki",
+      "ne *gerekir?*"
+     ],
+     "size": 130
+    }
+   },
+   {
+    "start": 6.903,
+    "end": 10.563,
+    "sub": "Doğru veri. Doğru bağlantı. Ve tek bir muhatap.",
+    "visual": {
+     "kind": "list",
+     "items": [
+      "Doğru veri",
+      "Doğru bağlantı",
+      "Tek muhatap"
+     ]
+    }
+   },
+   {
+    "start": 10.963,
+    "end": 14.309,
+    "sub": "12 ulusal market. 10 yılı aşan deneyim.",
+    "visual": {
+     "kind": "stats",
+     "items": [
+      {
+       "v": "12+",
+       "l": "ulusal\nmarket"
+      },
+      {
+       "v": "10+",
+       "l": "yıl\ndeneyim"
+      }
+     ]
+    }
+   },
+   {
+    "start": 14.709,
+    "end": 18.362,
+    "sub": "Nasıl çalıştığımızı merak ediyorsanız, bizi takip edin.",
+    "visual": {
+     "kind": "cta",
+     "lines": [
+      "Nasıl",
+      "çalıştığımızı",
+      "*merak* mı",
+      "ediyorsunuz?",
+      "Takipte kalın."
+     ]
+    }
+   }
+  ]
+ }
+}
