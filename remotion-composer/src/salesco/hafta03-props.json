@@ -1,0 +1,291 @@
+{
+ "h03r1": {
+  "audio": "salesco/sessiz.wav",
+  "dur": 17.4,
+  "segs": [
+   {
+    "start": 0.3,
+    "end": 2.6,
+    "sub": "Listeleme görüşmesine girmeden önce kendinize 3 soru sorun.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Görüşmeye",
+      "girmeden",
+      "*3 soru*"
+     ],
+     "tag": "Listelemeden önce",
+     "size": 120
+    }
+   },
+   {
+    "start": 2.9,
+    "end": 5.3,
+    "sub": "Fiyatınızı değil, kilogram fiyatınızı rakiple karşılaştırın.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "TL/kg'niz",
+      "rakibe göre",
+      "*nerede?*"
+     ],
+     "tag": "Soru 1"
+    }
+   },
+   {
+    "start": 5.6,
+    "end": 8.0,
+    "sub": "İskonto ve katkı payından sonra marjınızı hesaplayın.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Promosyondan",
+      "sonra",
+      "*kâr*",
+      "*kalıyor mu?*"
+     ],
+     "tag": "Soru 2"
+    }
+   },
+   {
+    "start": 8.3,
+    "end": 10.7,
+    "sub": "Sipariş ve sevkiyat aksarsa raf boş kalır.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Siparişi",
+      "*aksatmadan*",
+      "karşılayabilir",
+      "misiniz?"
+     ],
+     "tag": "Soru 3",
+     "size": 88
+    }
+   },
+   {
+    "start": 11.0,
+    "end": 13.4,
+    "sub": "Üç başlık: TL/kg, marj, tedarik.",
+    "visual": {
+     "kind": "list",
+     "tag": "Kontrol listesi",
+     "items": [
+      "TL/kg",
+      "Marj",
+      "Tedarik"
+     ]
+    }
+   },
+   {
+    "start": 13.7,
+    "end": 16.8,
+    "sub": "Bu listeyi kaydedin, görüşmeden önce açıp bakın.",
+    "visual": {
+     "kind": "cta",
+     "lines": [
+      "Listeyi",
+      "*kaydedin.*",
+      "Görüşmeden",
+      "önce bakın."
+     ]
+    }
+   }
+  ]
+ },
+ "h03r2": {
+  "audio": "salesco/sessiz.wav",
+  "dur": 17.6,
+  "segs": [
+   {
+    "start": 0.3,
+    "end": 2.6,
+    "sub": "Promosyon ciroyu artırır. Peki kârı?",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Ciro arttı.",
+      "*Kâr nerede?*"
+     ],
+     "tag": "Promosyon",
+     "size": 120
+    }
+   },
+   {
+    "start": 2.9,
+    "end": 5.2,
+    "sub": "Fiyattan verilen her indirim doğrudan marjınızdan çıkar.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "İndirim",
+      "doğrudan",
+      "*marjdan*",
+      "çıkar."
+     ]
+    }
+   },
+   {
+    "start": 5.5,
+    "end": 7.8,
+    "sub": "İnsört, stant ve broşür bedelleri de kampanya maliyetidir.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "İnsört ve stant",
+      "bedeli de",
+      "*maliyettir.*"
+     ],
+     "size": 92
+    }
+   },
+   {
+    "start": 8.1,
+    "end": 11.0,
+    "sub": "Kampanyadan önce bu dört kalemi hesaplayın.",
+    "visual": {
+     "kind": "steps",
+     "items": [
+      {
+       "n": "01",
+       "t": "İskonto",
+       "d": "Marjdan çıkar"
+      },
+      {
+       "n": "02",
+       "t": "Katkı payı",
+       "d": "Maliyete eklenir"
+      },
+      {
+       "n": "03",
+       "t": "Ek hacim",
+       "d": "Maliyeti karşılıyor mu?"
+      },
+      {
+       "n": "04",
+       "t": "Sonrası",
+       "d": "Satış nereye döndü?"
+      }
+     ]
+    }
+   },
+   {
+    "start": 11.3,
+    "end": 13.6,
+    "sub": "Toplam ciroya değil, market bazında kâra bakın.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Toplam ciro",
+      "*yetmez.*",
+      "Market bazında",
+      "bakın."
+     ],
+     "size": 92
+    }
+   },
+   {
+    "start": 13.9,
+    "end": 17.0,
+    "sub": "Son kampanyanız kâr ettirdi mi? Yorumlarda yazın.",
+    "visual": {
+     "kind": "cta",
+     "lines": [
+      "Son kampanyanız",
+      "kâr ettirdi mi?",
+      "*Yorumda*",
+      "*yazın.*"
+     ]
+    }
+   }
+  ]
+ },
+ "h03r3": {
+  "audio": "salesco/sessiz.wav",
+  "dur": 17.4,
+  "segs": [
+   {
+    "start": 0.3,
+    "end": 2.6,
+    "sub": "Ürününüz ulusal market rafına girdi. Peki sonra?",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Rafa girdiniz.",
+      "*Sonra ne?*"
+     ],
+     "tag": "Listelendiniz",
+     "size": 110
+    }
+   },
+   {
+    "start": 2.9,
+    "end": 5.2,
+    "sub": "Listelenmek işin sonu değil, başlangıcıdır.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Listelenmek",
+      "*başlangıçtır.*"
+     ],
+     "size": 104
+    }
+   },
+   {
+    "start": 5.5,
+    "end": 8.2,
+    "sub": "Sahada düzenli izlenmesi gereken dört şey var.",
+    "visual": {
+     "kind": "list",
+     "tag": "Sahada izleyin",
+     "items": [
+      "Raf görünürlüğü",
+      "Stok",
+      "Sipariş",
+      "Fiyat etiketi"
+     ]
+    }
+   },
+   {
+    "start": 8.5,
+    "end": 10.8,
+    "sub": "Rafta olmayan ürün satılmaz.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Boş raf",
+      "*satış*",
+      "kaybettirir."
+     ]
+    }
+   },
+   {
+    "start": 11.1,
+    "end": 13.4,
+    "sub": "Her zincirin düzeni farklı, takibi de ayrı yapılmalı.",
+    "visual": {
+     "kind": "head",
+     "lines": [
+      "Her zincir",
+      "*ayrı takip*",
+      "ister."
+     ]
+    }
+   },
+   {
+    "start": 13.7,
+    "end": 16.8,
+    "sub": "Sahada en çok neyi kaçırıyorsunuz? Yorumlarda yazın.",
+    "visual": {
+     "kind": "cta",
+     "lines": [
+      "Sahada",
+      "en çok neyi",
+      "kaçırıyorsunuz?",
+      "*Yorumda yazın.*"
+     ]
+    }
+   }
+  ]
+ }
+}
